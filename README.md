@@ -148,10 +148,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🐛 Issues
 
-If you encounter any issues or have suggestions, please [create an issue](https://github.com/yourusername/challenge-tracker/issues) on GitHub.
+If you encounter any issues or have suggestions, please [create an issue](https://github.com/ChaOscDelEch/Challenge-Tracker/issues) on GitHub.
 
-## 📧 Contact
-
-Your Name - your.email@example.com
-
-Project Link: [https://github.com/yourusername/challenge-tracker](https://github.com/yourusername/challenge-tracker)
